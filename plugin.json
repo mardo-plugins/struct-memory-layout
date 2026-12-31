@@ -1,0 +1,66 @@
+{
+  "api": 1,
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "id": "mardo.struct-memory-layout",
+  "name": "Struct Memory Layout",
+  "description": "Audit C and Rust field offsets, padding and cache lines. Compare field orders and copy memory maps, Markdown tables and compile-time checks.",
+  "commands": [
+    {
+      "id": "struct-memory-layout.preview",
+      "title": "Struct Memory Layout · Preview memory map"
+    },
+    {
+      "id": "struct-memory-layout.optimized",
+      "title": "Struct Memory Layout · Preview reordered memory map"
+    },
+    {
+      "id": "struct-memory-layout.report",
+      "title": "Struct Memory Layout · Copy Markdown audit"
+    },
+    {
+      "id": "struct-memory-layout.svg",
+      "title": "Struct Memory Layout · Copy memory map SVG"
+    },
+    {
+      "id": "struct-memory-layout.reordered-svg",
+      "title": "Struct Memory Layout · Copy reordered memory map SVG"
+    },
+    {
+      "id": "struct-memory-layout.c",
+      "title": "Struct Memory Layout · Copy C static assertions"
+    },
+    {
+      "id": "struct-memory-layout.rust",
+      "title": "Struct Memory Layout · Copy Rust static assertions"
+    }
+  ],
+  "settings": [
+    {
+      "id": "abi",
+      "title": "Default ABI",
+      "type": "choice",
+      "choices": [
+        "LP64",
+        "LLP64",
+        "ILP32"
+      ],
+      "default": "LP64"
+    },
+    {
+      "id": "cacheLine",
+      "title": "Cache line size in bytes",
+      "type": "number",
+      "default": 64
+    }
+  ]
+}
